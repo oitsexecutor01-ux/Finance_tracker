@@ -6,7 +6,7 @@ const connectDB = require('./config/db');
 const errorHandler = require('./middleware/errorHandler');
 const dns = require("node:dns")
 dns.setServers(['8.8.8.8', '8.8.4.4'])
-
+ 
 // Load env vars
 dotenv.config();
 

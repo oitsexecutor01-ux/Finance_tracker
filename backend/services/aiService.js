@@ -10,10 +10,10 @@ const Category = require('../models/Category');
 const generateResponse = async (messages, tools = null) => {
   try {
     const payload = {
-      model: 'openai/gpt-4o',
+      model: process.env.OPENROUTER_MODEL || 'openai/gpt-4o-mini',
       messages: messages,
-      max_tokens: 1000
-    };
+      max_tokens: 500
+    };  
     if (tools) {
       payload.tools = tools;
     }
