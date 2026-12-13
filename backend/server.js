@@ -22,7 +22,7 @@ const app = express();
 const corsOptions = {
   origin: [
     'https://finance-tracker-seven-liart.vercel.app',
-    'https://finance-tracker-0l8c.onrender.com',
+    'https://finance-tracker-22he.onrender.com',
     process.env.CLIENT_URL,
     /^http:\/\/localhost:\d+$/,
   ].filter(Boolean),
